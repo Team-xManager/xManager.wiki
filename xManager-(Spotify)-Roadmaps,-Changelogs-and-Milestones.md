@@ -318,5 +318,12 @@ N/A
 **xManager v3.0 (2022)**  
 ☑ Added SafetyNet and Backend Enforcements  
 
-# Plans and Future  
-☒ Beta Patches (20??) - Can be found at the settings.  
+# Plans and The Future  
+📌 Giveaways! (2022) - Giving back to the community.  
+📌 Hosting Upgrades (2022) - Need to speed things up!  
+📌 Beta Patches (20??) - Can be found at the settings.  
+📌 xManager (Spotify) Backup File [20??] - Build xManager (Spotify) on your phone.  
+
+**Upcoming Projects**  
+📌 Seiche (Tidal) [2022] - Sister app of xManager (Spotify) but for Tidal.  
+📌 ??? [20??] - ???
