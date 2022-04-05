@@ -18,6 +18,12 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v3.3 (2022)**  
+- [x] Updated Alert Dialog UI with Minor Fixes  
+- [x] Updated Progress Dialog UI with Minor Fixes  
+- [x] Updated Animations and Transitions  
+- [x] Fixed Incorrect Text, Sizes and Formats  
+
 **xManager v3.2 (2022)**  
 - [x] Updated Manager Icon  
 - [x] Updated Manager Font  
@@ -111,6 +117,14 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v3.3 (2022)**  
+- [x] Updated English Translation (Thanks Dyras!)  
+- [x] Updated Rewarded Ads  
+- [x] Updated Discord Link  
+- [x] Updated About  
+- [x] Updated FAQ (Image Format)  
+- [x] Fixed and Updated File Checkers  
+
 **xManager v3.2 (2022)**  
 - [x] Significantly Reduced APK Size to 6MB (Based on AAB)  
 - [x] Added/Updated Polish Translation (Thanks dearminder!)  
