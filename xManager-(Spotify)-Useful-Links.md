@@ -1,4 +1,4 @@
-<img width="500" height="100" src="https://i.ibb.co/xGWnmZz/x-Manager-Banner-Animated.gif">
+<img width="1000" src="https://i.ibb.co/xGWnmZz/x-Manager-Banner-Animated.gif">
 
 * **Website:** https://xmanager-v2.github.io/  
 * **Github:** https://github.com/xManager-v2/xManager-Spotify  
