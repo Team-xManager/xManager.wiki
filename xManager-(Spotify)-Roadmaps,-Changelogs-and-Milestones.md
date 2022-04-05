@@ -1,3 +1,5 @@
+<img width="1000" src="https://i.ibb.co/xGWnmZz/x-Manager-Banner-Animated.gif">
+
 # Features  
 - [x] Cloned Versions (2022) - Can be found at the settings.  
 - [x] Disable Rewarded Ads (2022) - Can be found at the settings.  
