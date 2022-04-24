@@ -18,6 +18,13 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v3.4 (2022)**  
+- [x] Updated List Views (For Regular, Amoled and Changelogs)  
+- [x] Updated List Views Text Format (For Regular, Amoled and Changelogs)  
+- [x] Updated About (Supporters section should now sync real-time)  
+- [x] Updated Website (Redesign UI with our official domain)  
+- [x] Updated FAQ (Base on the redesign website)  
+
 **xManager v3.3 (2022)**  
 - [x] Updated Alert Dialog UI with Minor Fixes  
 - [x] Updated Progress Dialog UI with Minor Fixes  
@@ -117,6 +124,17 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v3.4 (2022)**  
+- [x] Updated Firebase API to Public API  
+- [x] Updated File Hosting  
+- [x] Updated French Translation (Thanks Luxchar!)  
+- [x] Updated Italian Translation (Thanks albertopasqualetto!)  
+- [x] Reworked and Rebuild Deprecated Codes  
+- [x] Removed Firebase SDK (Due to API changes)  
+- [x] Fixed API Callbacks (Unable to load properly)  
+- [x] Fixed File Hostings (Unable to download properly)  
+- [x] Fixed Cloned Downgrades (Unable to show the dialog)  
+
 **xManager v3.3 (2022)**  
 - [x] Updated English Translation (Thanks Dyras!)  
 - [x] Updated Rewarded Ads  
@@ -328,6 +346,7 @@ N/A
 - [x] Dropbox (2021)  
 
 # API  
+- [x] GitHub (2022)  
 - [x] Firebase Database (2021-2022)  
 
 # Backend Security  
@@ -335,8 +354,8 @@ N/A
 - [x] Added SafetyNet and Backend Enforcements  
 
 # Plans and The Future  
+- [x] Hosting Upgrades (2022) - Need to speed things up!  
 📌 Giveaways! (2022) - Giving back to the community.  
-📌 Hosting Upgrades (2022) - Need to speed things up!  
 📌 Beta Patches (20??) - Can be found at the settings.  
 📌 xManager (Spotify) Backup File [20??] - Build xManager (Spotify) on your phone.  
 
