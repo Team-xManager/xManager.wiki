@@ -1,6 +1,6 @@
 <img width="1000" src="https://i.ibb.co/xGWnmZz/x-Manager-Banner-Animated.gif">
 
-* **Website:** https://xmanager-v2.github.io/  
+* **Website:** https://xmanagerapp.com/  
 * **Github:** https://github.com/xManager-v2/xManager-Spotify  
 * **Discord:** https://discord.gg/dnpKn5Wufm  
 * **Reddit:** https://www.reddit.com/r/xManagerApp/  
