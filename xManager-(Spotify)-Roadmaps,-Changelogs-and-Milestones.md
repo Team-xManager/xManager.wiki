@@ -5,8 +5,8 @@
 - [x] Disable Rewarded Ads (2022) - Can be found at the settings.  
 - [x] List Auto-Refresh (2021) - Can be found at the settings.  
 - [x] Force Auto-Install (2021) - Can be found at the settings.  
-- [x] Copy URL Mode (2021) - Can be found at the settings.  
-- [x] Hide Navigation (2021) - Can be found at the settings.  
+- [x] Copy URL Mode (2021) - Can be found at the settings [REMOVED].  
+- [x] Hide Navigation (2021) - Can be found at the settings [REMOVED].  
 - [x] Themes (2021) - Can be found at the settings.  
 - [x] Languages (2021) - Can be found at the settings.  
 - [x] APK Location (2021) - Can be found at the settings.  
@@ -18,6 +18,10 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v3.5 (2022)**  
+- [x] Updated Dialog UI  
+- [x] Updated Switch UI  
+
 **xManager v3.4 (2022)**  
 - [x] Updated List Views (For Regular, Amoled and Changelogs)  
 - [x] Updated List Views Text Format (For Regular, Amoled and Changelogs)  
@@ -124,6 +128,12 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v3.5 (2022)**  
+- [x] Updated Animations  
+- [x] Removed and Simplified Copy URL Mode  
+- [x] Removed Hide Navigation (Deprecated)  
+- [x] Fixed API Token Expired (Causes Splash Loop)  
+
 **xManager v3.4 (2022)**  
 - [x] Updated Firebase API to Public API  
 - [x] Updated File Hosting  
@@ -355,8 +365,7 @@ N/A
 
 # Plans and The Future  
 - [x] Hosting Upgrades (2022) - Need to speed things up!  
-📌 Giveaways! (2022) - Giving back to the community.  
-📌 Beta Patches (20??) - Can be found at the settings.  
+📌 Giveaways! (2022) - Giving back to the community.   
 📌 xManager (Spotify) Backup File [20??] - Build xManager (Spotify) on your phone.  
 
 **Upcoming Projects**  
