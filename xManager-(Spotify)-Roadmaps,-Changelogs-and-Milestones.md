@@ -18,6 +18,11 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v3.6 (2022)**  
+- [x] Implemented Adaptive Icon  
+- [x] Some UI Fixed  
+- [x] Some Text Fixed  
+
 **xManager v3.5 (2022)**  
 - [x] Updated Dialog UI  
 - [x] Updated Switch UI  
@@ -128,6 +133,14 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v3.6 (2022)**  
+- [x] Implemented Cloud Notification  
+- [x] Minimum SDK Changed to 26 (Android 8.0) [For Adaptive Icon]  
+- [x] Improved Android 12 Compatibility  
+- [x] Added Slovak Translation (Thanks KaldonM!)  
+- [x] Some Old Codes Revised  
+- [x] Some Animations Added  
+
 **xManager v3.5 (2022)**  
 - [x] Updated Animations  
 - [x] Removed and Simplified Copy URL Mode  
