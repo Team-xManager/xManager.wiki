@@ -18,6 +18,9 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v3.7 (2022)**  
+N/A  
+
 **xManager v3.6 (2022)**  
 - [x] Implemented Adaptive Icon  
 - [x] Some UI Fixed  
@@ -133,6 +136,13 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v3.7 (2022)**  
+- [x] Added Swedish Translation (Thanks rexobo!)  
+- [x] Added Landscape Support (Beta)  
+- [x] Changed Apk Location Path to 'Download' as Default  
+- [x] Downloading File Also Copy The File URL  
+- [x] Firebase Components Removed (Deprecated)  
+
 **xManager v3.6 (2022)**  
 - [x] Implemented Cloud Notification  
 - [x] Minimum SDK Changed to 26 (Android 8.0) [For Adaptive Icon]  
