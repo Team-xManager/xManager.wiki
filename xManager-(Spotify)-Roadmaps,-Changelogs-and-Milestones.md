@@ -18,6 +18,9 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v3.8 (2022)**  
+- [x] Some Text Changed  
+
 **xManager v3.7 (2022)**  
 N/A  
 
@@ -136,6 +139,12 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v3.8 (2022)**  
+- [x] Added Finnish Translation (Thanks AfraidOfTheBigBlack and lilko1ra!)  
+- [x] Updated Slovenian Translation (Thanks Myst1cX!)  
+- [x] Fixed File Remover Bug (Wipes download folder) [Will only delete the directory folder]  
+- [x] Fixed Play Store Update Bug  
+
 **xManager v3.7 (2022)**  
 - [x] Added Swedish Translation (Thanks rexobo!)  
 - [x] Added Landscape Support (Beta)  
