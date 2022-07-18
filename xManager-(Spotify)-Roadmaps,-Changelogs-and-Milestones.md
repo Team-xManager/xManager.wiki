@@ -18,6 +18,9 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v3.9 (2022)**  
+N/A  
+
 **xManager v3.8 (2022)**  
 - [x] Some Text Changed  
 
@@ -139,6 +142,10 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v3.9 (2022)**  
+- [x] Added 'Fixer' Feature [Download Fixer] (Can be use as an alternative method when download get stuck at 0%)  
+- [x] Downgraded Dexer from D8 to DX  
+
 **xManager v3.8 (2022)**  
 - [x] Added Finnish Translation (Thanks AfraidOfTheBigBlack and lilko1ra!)  
 - [x] Updated Slovenian Translation (Thanks Myst1cX!)  
