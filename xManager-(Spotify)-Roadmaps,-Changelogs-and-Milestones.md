@@ -415,8 +415,7 @@ N/A
 
 # Plans and The Future  
 - [x] Hosting Upgrades (2022) - Need to speed things up!  
-- [ ] Giveaways! (2022) - Giving back to the community.   
 
 **Upcoming Projects**  
-- [ ] Seiche (Tidal) [2022] - Sister app of xManager (Spotify) but for Tidal.  
+- [ ] Seiche (Tidal) [20??] - Sister app of xManager (Spotify) but for Tidal.  
 - [ ] ??? [20??] - ???
