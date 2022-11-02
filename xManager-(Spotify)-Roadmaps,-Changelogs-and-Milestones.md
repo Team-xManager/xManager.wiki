@@ -18,6 +18,9 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v4.1 (2022)**  
+N/A  
+
 **xManager v4.0 (2022)**  
 N/A  
 
@@ -145,13 +148,22 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v4.1 (2022)**  
+- [x] Added Important Notification  
+- [x] Added/Updated Bulgarian Translation (Thanks meorro and martinov83!)  
+- [x] Updated Chinese - Traditional Translation (Thanks TragicLifeHu!)  
+- [x] Updated Romanian Translation (Thanks StephenTheMoldovanxdxin!)  
+- [x] Updated French Translation (Thanks xerta555!)  
+- [x] Updated Spanish Translation (Thanks Snapdragon845GMS!)  
+- [x] Updated Korean Translation (Thanks Annyeong-One!)  
+
 **xManager v4.0 (2022)**  
-- [x] Dexer Upgraded from D8 to DX
-- [x] Added Czech Translation (Thanks rex2630!)
-- [x] Added Chinese - Traditional Translation (Thanks cracky5322!)
-- [x] Updated Chinese - Simplified Translation (Thanks zelixdxin!)
-- [x] Updated French Translation (Thanks xerta555 and GlThibault!)
-- [x] Updated Finnish Translation (Thanks KasperiP!)
+- [x] Dexer Upgraded from D8 to DX  
+- [x] Added Czech Translation (Thanks rex2630!)  
+- [x] Added Chinese - Traditional Translation (Thanks cracky5322!)  
+- [x] Updated Chinese - Simplified Translation (Thanks zelixdxin!)  
+- [x] Updated French Translation (Thanks xerta555 and GlThibault!)  
+- [x] Updated Finnish Translation (Thanks KasperiP!)  
 
 **xManager v3.9 (2022)**  
 - [x] Added 'Fixer' Feature [Download Fixer] (Can be use as an alternative method when download get stuck at 0%)  
