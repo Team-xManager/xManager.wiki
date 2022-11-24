@@ -1,6 +1,7 @@
 <img width="1000" src="https://i.ibb.co/xGWnmZz/x-Manager-Banner-Animated.gif">
 
 # Features  
+- [x] Spotify Lite (2022) - Can be found at the main screen.  
 - [x] Cloned Versions (2022) - Can be found at the settings.  
 - [x] Disable Rewarded Ads (2022) - Can be found at the settings.  
 - [x] List Auto-Refresh (2021) - Can be found at the settings.  
@@ -18,6 +19,10 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v4.2 (2022)**  
+- [x] Updated Patched Infos  
+- [x] Updated Splash Screen Text  
+
 **xManager v4.1 (2022)**  
 N/A  
 
@@ -148,6 +153,13 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v4.2 (2022)**  
+- [x] Added Spotify Lite  
+- [x] Updated Spanish Translation (Thanks Zkyclad!)  
+- [x] Fixed Notification (Thanks zankyr!)  
+- [x] Fixed Layouts and Some Grammatical Errors  
+- [x] Minor Bugs Fixed, Optimizations and Improvements  
+
 **xManager v4.1 (2022)**  
 - [x] Added Important Notification  
 - [x] Added/Updated Bulgarian Translation (Thanks meorro and martinov83!)  
@@ -423,7 +435,7 @@ N/A
 
 # Backend Security  
 **xManager v3.0 (2022)**  
-- [x] Added SafetyNet and Backend Enforcements  
+- [x] Added SafetyNet and Backend Enforcements [REMOVED]  
 
 # Plans and The Future  
 - [x] Hosting Upgrades (2022) - Need to speed things up!  
