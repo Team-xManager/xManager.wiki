@@ -19,6 +19,11 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v4.3 (2022)**  
+- [x] Migrated from MaterialComponents to Material You (M3)  
+- [x] Reworked Alert and Progress Dialog  
+- [x] Other Layouts and Texts Adjusted  
+
 **xManager v4.2 (2022)**  
 - [x] Updated Patched Infos  
 - [x] Updated Splash Screen Text  
@@ -153,6 +158,16 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v4.3 (2022)**  
+- [x] Added Mirror Links (To avoid abuse)  
+- [x] Added Serbian (Cyrillic) Translation (Thanks nexiRS!)  
+- [x] Added Serbian (Latin) Translation (Thanks nexiRS!)  
+- [x] Updated Copy Url Link (Mirror Link by default)  
+- [x] Updated Telegram Link  
+- [x] Fixed Alert Dialog Bug (Expanding after idle)  
+- [x] Fixed Reminder Notification (Causes java.lang.NoSuchMethodError)  
+- [x] Minor Bugs Fixed, Optimizations and Improvements
+
 **xManager v4.2 (2022)**  
 - [x] Added Spotify Lite  
 - [x] Updated Spanish Translation (Thanks Zkyclad!)  
