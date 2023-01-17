@@ -454,5 +454,4 @@ N/A
 - [x] Hosting Upgrades (2022) - Need to speed things up!  
 
 **Upcoming Projects**  
-- [ ] Seiche (Tidal) [20??] - Sister app of xManager (Spotify) but for Tidal.  
 - [ ] ??? [20??] - ???
