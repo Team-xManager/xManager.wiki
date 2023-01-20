@@ -1,4 +1,4 @@
-<img width="1000" src="https://i.ibb.co/xGWnmZz/x-Manager-Banner-Animated.gif">
+<img width="1000" src="https://bit.ly/3wC1Xsp">
 
 * **Website:** https://xmanagerapp.com/  
 * **Github:** https://github.com/xManager-App/xManager  
