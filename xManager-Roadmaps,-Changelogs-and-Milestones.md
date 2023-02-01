@@ -18,6 +18,10 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v4.4 (2023)**  
+- [x] Some Icons Changed  
+- [x] Some Texts Changed  
+
 **xManager v4.3 (2022)**  
 - [x] Migrated from MaterialComponents to Material You (M3)  
 - [x] Reworked Alert and Progress Dialog  
@@ -157,6 +161,17 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v4.4 (2023)**  
+- [x] Reverted Target SDK Version to 29 (Android 10)  
+- [x] Upgraded Java Version to 11  
+- [x] Added Catalan Translation (Thanks tomaquet18!)  
+- [x] Added Latvian Translation (Thanks ClientSiderz!)  
+- [x] Added German Translation (Thanks 4NDROM3DA!)  
+- [x] Fixed Duplicate Attributes and Incorrect String Resources (Thanks Arian04!)  
+- [x] Removed Manage External Storage Permission  
+- [x] Removed Unnecessary Permissions  
+
+
 **xManager v4.3 (2022)**  
 - [x] Added Mirror Links (To avoid abuse)  
 - [x] Added Serbian (Cyrillic) Translation (Thanks nexiRS!)  
@@ -165,13 +180,11 @@ N/A
 - [x] Updated Telegram Link  
 - [x] Fixed Alert Dialog Bug (Expanding after idle)  
 - [x] Fixed Reminder Notification (Causes java.lang.NoSuchMethodError)  
-- [x] Minor Bugs Fixed, Optimizations and Improvements
 
 **xManager v4.2 (2022)**  
 - [x] Updated Spanish Translation (Thanks Zkyclad!)  
 - [x] Fixed Notification (Thanks zankyr!)  
 - [x] Fixed Layouts and Some Grammatical Errors  
-- [x] Minor Bugs Fixed, Optimizations and Improvements  
 
 **xManager v4.1 (2022)**  
 - [x] Added Important Notification  
