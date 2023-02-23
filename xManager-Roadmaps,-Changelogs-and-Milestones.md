@@ -18,6 +18,10 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v4.5 (2023)**  
+- [x] Some Texts Changed  
+- [x] Some Layout Adjusted  
+
 **xManager v4.4 (2023)**  
 - [x] Some Icons Changed  
 - [x] Some Texts Changed  
@@ -161,6 +165,11 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v4.5 (2023)**  
+- [x] Added Merged Patches
+- [x] Added Experimentals
+- [x] Added Dialog Animations
+
 **xManager v4.4 (2023)**  
 - [x] Reverted Target SDK Version to 29 (Android 10)  
 - [x] Upgraded Java Version to 11  
