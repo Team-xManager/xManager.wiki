@@ -1,4 +1,6 @@
-<img width="1000" src="https://bit.ly/3wC1Xsp">
+<p align="center">
+  <img width="200" src="https://i.ibb.co/64bJncy/xmanger.gif">
+</p>
 
 # Features  
 - [x] Cloned Versions (2022) - Can be found at the settings.  
