@@ -1,4 +1,6 @@
-<img width="1000" src="https://bit.ly/3wC1Xsp">
+<p align="center">
+  <img width="200" src="https://i.ibb.co/64bJncy/xmanger.gif">
+</p>
 
 * **Website:** https://xmanagerapp.com/  
 * **Github:** https://github.com/xManager-App/xManager  
