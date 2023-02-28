@@ -3,6 +3,8 @@
 </p>
 
 # Features  
+- [x] Refetch and Reboot (2023) - Can be found at the settings.  
+- [x] Experimental Versions (2023) - Can be found at the experimental settings.  
 - [x] Cloned Versions (2022) - Can be found at the settings.  
 - [x] Disable Rewarded Ads (2022) - Can be found at the settings.  
 - [x] List Auto-Refresh (2021) - Can be found at the settings.  
@@ -20,6 +22,14 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v4.6 (2023)**  
+- [x] Removed CPU/ARCH Informations  
+- [x] Patched Information Changed  
+- [x] Some Texts Changed  
+- [x] Some Animations Changed  
+- [x] Some Layout Adjusted  
+- [x] Some List Views Removed and Reworked  
+
 **xManager v4.5 (2023)**  
 - [x] Some Texts Changed  
 - [x] Some Layout Adjusted  
@@ -167,6 +177,10 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v4.6 (2023)**  
+- [x] Added Refetch and Reboot (Settings)  
+- [x] Removed VPN Detection  
+
 **xManager v4.5 (2023)**  
 - [x] Added Merged Patches
 - [x] Added Experimentals
