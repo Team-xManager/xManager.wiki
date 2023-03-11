@@ -22,6 +22,9 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v4.7 (2023)**  
+N/A
+
 **xManager v4.6 (2023)**  
 - [x] Removed CPU/ARCH Informations  
 - [x] Patched Information Changed  
@@ -177,6 +180,17 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v4.7 (2023)**  
+- [x] Updated Serbian (Cyrillic) Translation (Thanks nexiRS!)  
+- [x] Updated Serbian (Latin) Translation (Thanks nexiRS!)  
+- [x] Updated Traditional Chinese Translation (Thanks TragicLifeHu!)  
+- [x] Added Cached Data Boot Up Check (This automatically fix the latest version and listview bug)  
+- [x] Added Cookies and User-Agent in Download Manager  
+- [x] Reworked Initial Optimization Load Time  
+- [x] Fixed Cloned Version Upgrade and Signature Checker  
+- [x] Fixed Experimental Cloned Version Upgrade and Signature Checker  
+- [x] Fixed Patched Titles (To avoid confusion)  
+
 **xManager v4.6 (2023)**  
 - [x] Added Refetch and Reboot (Settings)  
 - [x] Removed VPN Detection  
