@@ -22,6 +22,9 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v4.9 (2023)**  
+N/A
+
 **xManager v4.8 (2023)**  
 N/A
 
@@ -183,6 +186,12 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v4.9 (2023)**  
+- [x] Added Hungarian Translation (Thanks gurtnyi!)  
+- [x] Updated Russian Translation (Thanks vanja-san!)  
+- [x] Fixed Mirror Links ActivityNotFound Exception  
+- [x] Minor Optimizations and Improvements  
+
 **xManager v4.8 (2023)**  
 - [x] Added Sinhala Translation (Thanks Psycho649!)  
 - [x] Reworked Progress Dialog  
