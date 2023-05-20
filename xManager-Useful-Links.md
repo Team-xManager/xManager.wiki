@@ -3,7 +3,7 @@
 </p>
 
 * **Website:** https://xmanagerapp.com/  
-* **Github:** https://github.com/xManager-App/xManager  
+* **GitHub:** https://github.com/xManager-App/xManager  
 * **Discord:** https://discord.gg/dnpKn5Wufm  
 * **Reddit:** https://www.reddit.com/r/xManagerApp/  
 * **Telegram (xManager Updates):** https://t.me/xManagerUpdates  
