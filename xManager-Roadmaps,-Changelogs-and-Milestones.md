@@ -3,22 +3,22 @@
 </p>
 
 # Features  
-- [x] Refetch and Reboot (2023) - Can be found at the settings.  
-- [x] Experimental Versions (2023) - Can be found at the experimental settings.  
-- [x] Cloned Versions (2022) - Can be found at the settings.  
-- [x] Disable Rewarded Ads (2022) - Can be found at the settings.  
-- [x] List Auto-Refresh (2021) - Can be found at the settings.  
-- [x] Force Auto-Install (2021) - Can be found at the settings.  
-- [x] Copy URL Mode (2021) - Can be found at the settings [REMOVED].  
-- [x] Hide Navigation (2021) - Can be found at the settings [REMOVED].  
-- [x] Themes (2021) - Can be found at the settings.  
-- [x] Languages (2021) - Can be found at the settings.  
-- [x] APK Location (2021) - Can be found at the settings.  
-- [x] Clear Directory Folders (2021) - Can be found at the settings.  
-- [x] Reset Settings (2021) - Can be found at the settings.  
+- [x] Refetch and Reboot (2023) - Can be found in the settings.  
+- [x] Experimental Versions (2023) - Can be found in experimental settings.  
+- [x] Cloned Versions (2022) - Can be found in the settings.  
+- [x] Disable Rewarded Ads (2022) - Can be found in the settings.  
+- [x] List Auto-Refresh (2021) - Can be found in the settings.  
+- [x] Force Auto-Install (2021) - Can be found in the settings.  
+- [x] Copy URL Mode (2021) - Can be found in the settings [REMOVED].  
+- [x] Hide Navigation (2021) - Can be found in the settings [REMOVED].  
+- [x] Themes (2021) - Can be found in the settings.  
+- [x] Languages (2021) - Can be found in the settings.  
+- [x] APK Location (2021) - Can be found in the settings.  
+- [x] Clear Directory Folders (2021) - Can be found in the settings.  
+- [x] Reset Settings (2021) - Can be found in the settings.  
 - [x] Uninstall Patched (2021) - Can be found at the home under Manager Tools.  
 - [x] Open Patched App Settings (2021) - Can be found at the home under Manager Tools.  
-- [x] Clear Offline Cached Datas (2021) - Can be found at the home under Manager Tools.  
+- [x] Clear Offline Cached Data (2021) - Can be found at the home under Manager Tools.  
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
@@ -32,7 +32,7 @@ N/A
 N/A
 
 **xManager v4.6 (2023)**  
-- [x] Removed CPU/ARCH Informations  
+- [x] Removed CPU/ARCH Information  
 - [x] Patched Information Changed  
 - [x] Some Texts Changed  
 - [x] Some Animations Changed  
@@ -53,7 +53,7 @@ N/A
 - [x] Other Layouts and Texts Adjusted  
 
 **xManager v4.2 (2022)**  
-- [x] Updated Patched Infos  
+- [x] Updated Patched Info  
 - [x] Updated Splash Screen Text  
 
 **xManager v4.1 (2022)**  
@@ -81,17 +81,17 @@ N/A
 - [x] Updated Switch UI  
 
 **xManager v3.4 (2022)**  
-- [x] Updated List Views (For Regular, Amoled and Changelogs)  
-- [x] Updated List Views Text Format (For Regular, Amoled and Changelogs)  
-- [x] Updated About (Supporters section should now sync real-time)  
+- [x] Updated List Views (For Regular, Amoled, and Changelogs)  
+- [x] Updated List Views Text Format (For Regular, Amoled, and Changelogs)  
+- [x] Updated About (Supporters section should now sync in real-time)  
 - [x] Updated Website (Redesign UI with our official domain)  
-- [x] Updated FAQ (Base on the redesign website)  
+- [x] Updated FAQ (Based on the redesigned website)  
 
 **xManager v3.3 (2022)**  
 - [x] Updated Alert Dialog UI with Minor Fixes  
 - [x] Updated Progress Dialog UI with Minor Fixes  
 - [x] Updated Animations and Transitions  
-- [x] Fixed Incorrect Text, Sizes and Formats  
+- [x] Fixed Incorrect Text, Sizes, and Formats  
 
 **xManager v3.2 (2022)**  
 - [x] Updated Manager Icon  
@@ -102,7 +102,7 @@ N/A
 
 **xManager v3.0 (2022)**  
 - [x] Updated Manager's Icon  
-- [x] Upated Accent and Tint Colors  
+- [x] Updated Accent and Tint Colors  
 
 **xManager v2.9 (2022)**  
 - [x] Adjusted Social Links Text Sizes  
@@ -111,7 +111,7 @@ N/A
 - [x] Updated Alert Dialog Theme  
 - [x] Updated Progress Dialog Theme  
 - [x] Improved Overall Manager UI/UX  
-- [x] Reformatted Patched Informations  
+- [x] Reformatted Patched Information  
 - [x] Improved/Updated List Changelogs Layout  
 
 **xManager v2.7 (2022)**  
@@ -120,7 +120,7 @@ N/A
 **xManager v2.6 (2021)**  
 - [x] Some Text and UI Changes  
 - [x] Permanently Fixed Text Overwrap (Main Page and Settings)  
-- [x] Permanently Fixed UI Allignments  
+- [x] Permanently Fixed UI Alignments  
 - [x] Fixed UI for Lower DPI Devices   
 
 **xManager v2.5 (2021)**  
@@ -165,7 +165,7 @@ N/A
 - [x] Optimized UI for Lower DP/DIP Devices  
 
 **xManager v1.4 (2021)**  
-- [x] Changed Manager's Icon (Third time. People demanded for it. Why not?)  
+- [x] Changed Manager's Icon (Third time. People demanded it. Why not?)  
 - [x] Added 'Directory' on Download Complete  
 - [x] Added Clear Files Directory Info (Settings)  
 
@@ -179,7 +179,7 @@ N/A
 - [x] Added New Animations  
 
 **xManager v1.1 (2021)**  
-- [x] Changed App's Icon  
+- [x] Changed the App's Icon  
 - [x] Added Github Button  
 - [x] Added New Toast UI  
 - [x] Some layout changes  
@@ -202,7 +202,7 @@ N/A
 - [x] Updated Serbian (Cyrillic) Translation (Thanks nexiRS!)  
 - [x] Updated Serbian (Latin) Translation (Thanks nexiRS!)  
 - [x] Updated Traditional Chinese Translation (Thanks TragicLifeHu!)  
-- [x] Added Cached Data Boot Up Check (This automatically fix the latest version and listview bug)  
+- [x] Added Cached Data Boot Up Check (This automatically fixes the latest version and listview bug)  
 - [x] Added Cookies and User-Agent in Download Manager  
 - [x] Reworked Initial Optimization Load Time  
 - [x] Fixed Cloned Version Upgrade and Signature Checker  
@@ -215,7 +215,7 @@ N/A
 
 **xManager v4.5 (2023)**  
 - [x] Added Merged Patches
-- [x] Added Experimentals
+- [x] Added Experimental
 - [x] Added Dialog Animations
 
 **xManager v4.4 (2023)**  
@@ -261,7 +261,7 @@ N/A
 - [x] Updated Finnish Translation (Thanks KasperiP!)  
 
 **xManager v3.9 (2022)**  
-- [x] Added 'Fixer' Feature [Download Fixer] (Can be use as an alternative method when download get stuck at 0%)  
+- [x] Added 'Fixer' Feature [Download Fixer] (Can be used as an alternative method when the download gets stuck at 0%)  
 - [x] Downgraded Dexer from D8 to DX  
 
 **xManager v3.8 (2022)**  
@@ -331,7 +331,7 @@ N/A
 - [x] Added Easter Egg Quotes (LMAO!)  
 - [x] Updated Splash Activity  
 - [x] Updated Proguard and Optimizations  
-- [x] Fixed Devided by Zero Exception (Sort of)  
+- [x] Fixed Divided by Zero Exception (Sort of)  
 - [x] Fixed Cancel when Downloading (Added Try-Catch)  
 - [x] Minor Bugs Fixed and Stability Improvements  
 - [x] New Database (Also known as 'Origin')  
@@ -355,8 +355,8 @@ N/A
 
 **xManager v2.8 (2022)**  
 - [x] Added Reddit (Official Subreddit)  
-- [x] Added Cloned Version (Can be enable via settings)  
-- [x] Added Rewarded Ads (Can be disable via settings)  
+- [x] Added Cloned Version (Can be enabled via settings)  
+- [x] Added Rewarded Ads (Can be disabled via settings)  
 - [x] Added Signature Checker  
 - [x] Added Downgrade Checker  
 - [x] Added Patched File Checker  
@@ -367,7 +367,7 @@ N/A
 - [x] Added/Updated New Material Components Theme  
 - [x] Updated Credits  
 - [x] Improved Manager's Responsiveness (Installing and Uninstalling)  
-- [x] Rewrited and Reformatted Old and Recent Codes  
+- [x] Rewritten and Reformatted Old and Recent Codes  
 - [x] Removed Directory Files  
 - [x] Fixed Touched/Pressed Button Bugs  
 
@@ -380,7 +380,7 @@ N/A
 - [x] Improved Manager Update Dialog  
 - [x] Improved Try Catch Mechanism  
 - [x] Changed Data List and Patch Changelogs Transition Speed  
-- [x] Rewrited and Reformatted Old Codes  
+- [x] Rewritten and Reformatted Old Codes  
 - [x] Removed Unnecessary Permissions  
 - [x] Removed and Cut Unnecessary Codes  
 - [x] Simplified Data List Dialog (with Patched Information)  
@@ -388,21 +388,21 @@ N/A
 
 **xManager v2.6 (2021)**  
 - [x] Added Dutch Translation - Thanks Kevin!  
-- [x] Updated Translations for Turkish, Polish, Romanian, Korean and Spanish - Thanks to the respective translators!  
+- [x] Updated Translations for Turkish, Polish, Romanian, Korean, and Spanish - Thanks to the respective translators!  
 - [x] Minor Changes for Russian and Ukrainian Language  
-- [x] Added New Themes - White, Brown and Indigo  
+- [x] Added New Themes - White, Brown, and Indigo  
 - [x] Improved Manager's Stability  
 
 **xManager v2.5 (2021)**  
 - [x] Added Korean Translation - Thanks Apious!  
-- [x] Updated Translations for Slovenian, Arabic and Ukranian - Thanks to the respective translators!  
+- [x] Updated Translations for Slovenian, Arabic, and Ukrainian - Thanks to the respective translators!  
 - [x] Updated Translation for Portuguese (Brazil) submitted by Zilberto Junior  
-- [x] Added 3 New Theme - Pink, Blue Grey and Cyan  
+- [x] Added 3 New Theme - Pink, Blue Grey, and Cyan  
 - [x] Fixed Selection and Download Dialog (Due to compression)  
 - [x] Minor Changes for Russian and Ukrainian Language  
 
 **xManager v2.4 (2021)**  
-- [x] Disabled ProGuard (Until other security vendors whitelist all false-postive detections)  
+- [x] Disabled ProGuard (Until other security vendors whitelist all false-positive detections)  
 - [x] Removed Excess Languages  
 - [x] Fixed Theme and Language Selector Bugs  
 
@@ -410,7 +410,7 @@ N/A
 - [x] Added Discord (Official Spotify Mod Support Channel)  
 - [x] Removed Duplicate Language Codes  
 - [x] Removed Duplicate Theme Codes  
-- [x] Removed and Cut Unnecessary Codes (This lessen the file size of the MainActivity.java - This also resolved the issue of us removing and re-adding the file itself on our Github page so everyone can now see the commits/changes on the main file in future updates.)  
+- [x] Removed and Cut Unnecessary Codes (This lessen the file size of the MainActivity.java - This also resolved the issue of us removing and re-adding the file itself on our GitHub page so everyone can now see the commits/changes on the main file in future updates.)  
 - [x] Enhanced Stability and Speed Up Load Times  
 - [x] Fixed Random Crashes  
 
@@ -422,7 +422,7 @@ N/A
 **xManager v2.1 (2021)**  
 - [x] Added link checker  
 - [x] Added back press in settings and about  
-- [x] Versions are now categorized as latest, recent and older  
+- [x] Versions are now categorized as latest, recent, and older  
 
 **xManager v2.0 (2021)**  
 - [x] Added Romanian Translation (Thanks to NACH)  
@@ -437,7 +437,7 @@ N/A
 - [x] Added Turkish Translation  
 - [x] Added Maintenance Dialog Translations  
 - [x] Added Language Translations (Settings Title)  
-- [x] Revisioned Translations (French and other language with apostrophe)  
+- [x] Revisioned Translations (French and other languages with an apostrophe)  
 - [x] Fixed List Dialog Bug (Known bug in v1.7: Default language was not set up correctly)  
 
 **xManager v1.7 (2021)**  
@@ -468,18 +468,18 @@ N/A
 
 **xManager v1.4 (2021)**  
 - [x] Fixed List View (Unable to select any version)  
-- [x] Fixed Download Issue (Unable to download any version - occured in v1.3 Hot Fixed)  
+- [x] Fixed Download Issue (Unable to download any version - occurred in v1.3 Hot Fixed)  
 - [x] Fixed Force Auto-Install Switch (State not saving after closing and opening the manager)  
 - [x] Fixed Copy URL Mode Switch (State not saving after closing and opening the manager)  
 - [x] Fixed Force Auto-Install & UM Switch Bug (Disallow activating both at the same time)  
 - [x] Fixed Download Dialog Bug (Not closing properly after 100%)  
-- [x] Improved Clear Directory Folders (Will now delete the manager's directory folders, all downloaded apks and updates)  
+- [x] Improved Clear Directory Folders (Will now delete the manager's directory folders, all downloaded apps, and updates)  
 - [x] Adjusted Back Pressed Timer to 3 Seconds (1 second before)  
 - [x] Adjusted Reset Settings Button Layout  
 - [x] Adjusted Contributors Text Layout  
 - [x] Adjusted List View Data Strings  
 - [x] Adjusted Device CPU Strings  
-- [x] More Bugs Fixed (Or did I?)  
+- [x] More Bugs Fixed (Or Did I?)  
 
 **xManager v1.3 (2021)**  
 - [x] Minimum Android Version is 5.0 (No longer supports Android 4.1)  
@@ -487,8 +487,8 @@ N/A
 - [x] Fixed "Downloading File..." Bug (Not closing after 100%)  
 - [x] Fixed Refresh Sequence Bug (Not dimming properly)  
 - [x] Fixed Launch Tool Icon Bug  
-- [x] Adjusted Refresh Sequence to 3 Miliseconds  
-- [x] Adjusted Manager's Updater (Will show everytime the user launch the application)  
+- [x] Adjusted Refresh Sequence to 3 Milliseconds  
+- [x] Adjusted Manager's Updater (Will show every time the user launches the application)  
 - [x] Removed Unnecessary Codes & Layouts  
 - [x] Some Strings Changed  
 - [x] Some Bugs Fixed  
@@ -496,9 +496,9 @@ N/A
 **xManager v1.2 (2021)**  
 - [x] Added Settings  
 - [x] Added Hide Navigation Bar (Settings)  
-- [x] Moved Show Themes to Settings  
+- [x] Show Themes Moved to Settings  
 - [x] Fixed Maintenance Issue  
-- [x] Fixed Latest Version not syncing properly (Experimental)  
+- [x] Fixed the Latest Version not syncing properly (Experimental)  
 - [x] Fixed Notification Error (Due to resource obfuscation)  
 
 **xManager v1.1 (2021)**  
