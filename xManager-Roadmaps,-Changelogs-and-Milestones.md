@@ -22,6 +22,9 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v5.0 (2023)**  
+- [x] Some UI Changed  
+
 **xManager v4.9 (2023)**  
 N/A
 
@@ -186,6 +189,12 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v5.0 (2023)**  
+- [x] Added Wave Patched  
+- [x] Updated Bengali Translation (Thanks ssabit!)  
+- [x] Fixed Downgrade Errors  
+- [x] Minor Optimizations and Bug Fixed  
+
 **xManager v4.9 (2023)**  
 - [x] Added Hungarian Translation (Thanks gurtnyi!)  
 - [x] Updated Russian Translation (Thanks vanja-san!)  
