@@ -191,6 +191,7 @@ N/A
 # Internal  
 **xManager v5.0 (2023)**  
 - [x] Added Wave Patched  
+- [x] Added Copyable Changelogs (Long Press)  
 - [x] Updated Bengali Translation (Thanks ssabit!)  
 - [x] Fixed Downgrade Errors  
 - [x] Minor Optimizations and Bug Fixed  
