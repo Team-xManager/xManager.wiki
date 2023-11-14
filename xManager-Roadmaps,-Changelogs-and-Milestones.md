@@ -3,6 +3,11 @@
 </p>
 
 # Features  
+- [x] Disable Notification (2023) - Can be found in the settings. 
+- [x] Hide Stock Patched (2023) - Can be found in the settings. 
+- [x] Hide Amoled Patched (2023) - Can be found in the settings. 
+- [x] Hide Lite Patched (2023) - Can be found in the settings. 
+- [x] Hide Wave Patched (2023) - Can be found in the settings. 
 - [x] Refetch and Reboot (2023) - Can be found in the settings.  
 - [x] Experimental Versions (2023) - Can be found in experimental settings.  
 - [x] Cloned Versions (2022) - Can be found in the settings.  
@@ -22,6 +27,9 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v5.1 (2023)**  
+N/A
+
 **xManager v5.0 (2023)**  
 - [x] Some UI Changed  
 
@@ -189,6 +197,14 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v5.1 (2023)**  
+- [x] Added Disable Notification (Settings)  
+- [x] Added Hide Stock Patched (Settings)  
+- [x] Added Hide Amoled Patched (Settings)  
+- [x] Added Hide Lite Patched (Settings)  
+- [x] Added Hide Wave Patched (Settings)  
+- [x] Minor Optimizations and Bug Fixed  
+
 **xManager v5.0 (2023)**  
 - [x] Added Wave Patched  
 - [x] Added Copyable Changelogs (Long Press)  
