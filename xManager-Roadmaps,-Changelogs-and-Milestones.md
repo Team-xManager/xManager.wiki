@@ -27,20 +27,23 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v5.2 (2023)**  
+- [ ] N/A
+
 **xManager v5.1 (2023)**  
-N/A
+- [ ] N/A
 
 **xManager v5.0 (2023)**  
 - [x] Some UI Changed  
 
 **xManager v4.9 (2023)**  
-N/A
+- [ ] N/A
 
 **xManager v4.8 (2023)**  
-N/A
+- [ ] N/A
 
 **xManager v4.7 (2023)**  
-N/A
+- [ ] N/A
 
 **xManager v4.6 (2023)**  
 - [x] Removed CPU/ARCH Information  
@@ -68,19 +71,19 @@ N/A
 - [x] Updated Splash Screen Text  
 
 **xManager v4.1 (2022)**  
-N/A  
+- [ ] N/A  
 
 **xManager v4.0 (2022)**  
-N/A  
+- [ ] N/A  
 
 **xManager v3.9 (2022)**  
-N/A  
+- [ ] N/A  
 
 **xManager v3.8 (2022)**  
 - [x] Some Text Changed  
 
 **xManager v3.7 (2022)**  
-N/A  
+- [ ] N/A  
 
 **xManager v3.6 (2022)**  
 - [x] Implemented Adaptive Icon  
@@ -109,7 +112,7 @@ N/A
 - [x] Updated Manager Font  
 
 **xManager v3.1 (2022)**  
-N/A  
+- [ ] N/A  
 
 **xManager v3.0 (2022)**  
 - [x] Updated Manager's Icon  
@@ -135,7 +138,7 @@ N/A
 - [x] Fixed UI for Lower DPI Devices   
 
 **xManager v2.5 (2021)**  
-N/A  
+- [ ] N/A  
 
 **xManager v2.4 (2021)**  
 - [x] Adjusted UIs and Texts  
@@ -146,7 +149,7 @@ N/A
 - [x] Changed Theme Selection UI  
 
 **xManager v2.2 (2021)**  
-N/A  
+- [ ] N/A  
 
 **xManager v2.1 (2021)**  
 - [x] Some text changed  
@@ -162,7 +165,7 @@ N/A
 - [x] Fixed 'Copy URL' Button Text  
 
 **xManager v1.8 (2021)**  
-N/A  
+- [ ] N/A  
 
 **xManager v1.7 (2021)**  
 - [x] Changed Splash Logo  
@@ -197,6 +200,11 @@ N/A
 - [x] Some string changes  
 
 # Internal  
+**xManager v5.2 (2023)**  
+- [x] Added GDPR Consent Message (European Regulations)  
+- [x] Added Monet Icon (Thanks slavrom21!)  
+- [x] Some Optimizations and Improvements  
+
 **xManager v5.1 (2023)**  
 - [x] Added Disable Notification (Settings)  
 - [x] Added Hide Stock Patched (Settings)  
