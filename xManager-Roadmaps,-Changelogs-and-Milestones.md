@@ -3,6 +3,7 @@
 </p>
 
 # Features  
+- [x] Added Light Themes (2024) - Can be found in the settings. 
 - [x] Disable Notification (2023) - Can be found in the settings. 
 - [x] Hide Stock Patched (2023) - Can be found in the settings. 
 - [x] Hide Amoled Patched (2023) - Can be found in the settings. 
@@ -27,6 +28,16 @@
 - [x] Launch Patched App (2021) - Can be found at the home under Manager Tools.  
 
 # User Interface  
+**xManager v5.6 (2024)**  
+- [x] Some Layout Adjustments  
+
+**xManager v5.5 (2024)**  
+- [x] Added Light Themes  
+- [x] Removed Wave Patched  
+
+**xManager v5.4 (2024)**  
+- [x] Removed Wave Patched  
+
 **xManager v5.2 (2023)**  
 - [ ] N/A
 
@@ -200,6 +211,33 @@
 - [x] Some string changes  
 
 # Internal  
+**xManager v5.6 (2024)**  
+- [x] Added Mongolian Translation (Thanks Madvellony!)  
+- [x] Updated Spanish Translation (Thanks c-franco!)  
+- [x] Fixed Disable Notification Switch  
+- [x] Some Optimizations and Improvements  
+
+**xManager v5.5 (2024)**  
+- [x] Updated Portuguese Translation (Thanks Androide323!)  
+- [x] Updated Latvian Translation (Thanks gatesbydude!)  
+- [x] Fixed Clear Directory Folder  
+- [x] Some Optimizations and Improvements  
+
+**xManager v5.4 (2024)**  
+- [x] Added Thai Translation (Thanks MaxNjtk!)  
+- [x] Added Marathi Translation (Thanks 5eeTheaveragecoder!)  
+- [x] Added Malayalam Translation (Thanks TheChilledBuffalo!)  
+- [x] Added Croatian Translation (Thanks mrki1111!)  
+- [x] Added Hindi Translation (Thanks askadityapandey!)  
+- [x] Updated Turkish Translation (Thanks mikropsoft!)  
+- [x] Updated English Translation (Thanks TheChilledBuffalo!)  
+- [x] Changed Mirror Link Location  
+- [x] Changed APK Location  
+- [x] Android 14 Above Will Automatically Use Mirror Link By Default (Download Button)  
+- [x] Fixed Notification Issue  
+- [x] Fixed Reset Preferences Issue  
+- [x] Some Optimizations and Improvements  
+
 **xManager v5.2 (2023)**  
 - [x] Added GDPR Consent Message (European Regulations)  
 - [x] Added Monet Icon (Thanks slavrom21!)  
@@ -542,6 +580,7 @@
 - [x] Fixed Scroll View (Not scrolling properly for lower dpi devices)  
 
 # Hostings  
+- [x] Fileport (2024)
 - [x] Transfer.sh (2022)  
 - [x] GDrive (2021-2022)  
 - [x] Dropbox (2021)  
