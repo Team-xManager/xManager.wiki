@@ -8,4 +8,3 @@
 * **Reddit:** https://www.reddit.com/r/xManagerApp/  
 * **Telegram (xManager Updates):** https://t.me/xManagerUpdates  
 * **Telegram (Support):** https://t.me/xManagerSupport  
-* **Release-Apk:** https://forum.release-apk.com/
